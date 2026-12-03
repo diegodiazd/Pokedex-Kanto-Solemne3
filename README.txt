@@ -11,7 +11,7 @@ REPOSITORIO DEL PROYECTO
 https://github.com/diegodiazd/Pokedex-Kanto-Solemne3
 
 APLICACIÓN PUBLICADA EN STREAMLIT
-[REEMPLAZAR CON EL ENLACE PÚBLICO DE STREAMLIT ANTES DE ENTREGAR]
+[https://pokedex-kanto-solemne3.streamlit.app/]
 
 1. PROPÓSITO Y PÚBLICO OBJETIVO
 Aplicación interactiva desarrollada en Python y Streamlit para explorar las características de los 151 Pokémon originales de la región de Kanto, con énfasis en Pokémon Rojo Fuego. Está dirigida a estudiantes, jugadores y personas interesadas en analizar información de Pokémon.
