@@ -1,0 +1,152 @@
+﻿Nro_Pokedex,Pokemon,Habilidades_Principales,Fuente_Habilidad,Estado_Habilidades
+1,Bulbasaur,Overgrow,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+2,Ivysaur,Overgrow,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+3,Venusaur,Overgrow,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+4,Charmander,Blaze,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+5,Charmeleon,Blaze,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+6,Charizard,Blaze,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+7,Squirtle,Torrent,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+8,Wartortle,Torrent,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+9,Blastoise,Torrent,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+10,Caterpie,Shield Dust,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+11,Metapod,Shed Skin,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+12,Butterfree,Compound Eyes,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+13,Weedle,Shield Dust,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+14,Kakuna,Shed Skin,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+15,Beedrill,Swarm,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+16,Pidgey,Keen Eye,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+17,Pidgeotto,Keen Eye,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+18,Pidgeot,Keen Eye,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+19,Rattata,"Run Away, Guts",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+20,Raticate,"Run Away, Guts",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+21,Spearow,Keen Eye,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+22,Fearow,Keen Eye,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+23,Ekans,"Intimidate, Shed Skin",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+24,Arbok,"Intimidate, Shed Skin",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+25,Pikachu,Static,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+26,Raichu,Static,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+27,Sandshrew,Sand Veil,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+28,Sandslash,Sand Veil,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+29,Nidoran♀,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+30,Nidorina,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+31,Nidoqueen,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+32,Nidoran♂,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+33,Nidorino,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+34,Nidoking,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+35,Clefairy,Cute Charm,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+36,Clefable,Cute Charm,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+37,Vulpix,Flash Fire,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+38,Ninetales,Flash Fire,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+39,Jigglypuff,Cute Charm,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+40,Wigglytuff,Cute Charm,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+41,Zubat,Inner Focus,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+42,Golbat,Inner Focus,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+43,Oddish,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+44,Gloom,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+45,Vileplume,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+46,Paras,Effect Spore,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+47,Parasect,Effect Spore,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+48,Venonat,Compound Eyes,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+49,Venomoth,Shield Dust,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+50,Diglett,"Sand Veil, Arena Trap",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+51,Dugtrio,"Sand Veil, Arena Trap",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+52,Meowth,Pickup,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+53,Persian,Limber,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+54,Psyduck,"Damp, Cloud Nine",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+55,Golduck,"Damp, Cloud Nine",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+56,Mankey,Vital Spirit,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+57,Primeape,Vital Spirit,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+58,Growlithe,"Intimidate, Flash Fire",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+59,Arcanine,"Intimidate, Flash Fire",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+60,Poliwag,"Water Absorb, Damp",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+61,Poliwhirl,"Water Absorb, Damp",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+62,Poliwrath,"Water Absorb, Damp",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+63,Abra,"Synchronize, Inner Focus",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+64,Kadabra,"Synchronize, Inner Focus",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+65,Alakazam,"Synchronize, Inner Focus",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+66,Machop,Guts,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+67,Machoke,Guts,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+68,Machamp,Guts,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+69,Bellsprout,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+70,Weepinbell,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+71,Victreebel,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+72,Tentacool,"Clear Body, Liquid Ooze",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+73,Tentacruel,"Clear Body, Liquid Ooze",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+74,Geodude,"Rock Head, Sturdy",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+75,Graveler,"Rock Head, Sturdy",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+76,Golem,"Rock Head, Sturdy",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+77,Ponyta,"Run Away, Flash Fire",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+78,Rapidash,"Run Away, Flash Fire",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+79,Slowpoke,"Oblivious, Own Tempo",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+80,Slowbro,"Oblivious, Own Tempo",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+81,Magnemite,"Magnet Pull, Sturdy",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+82,Magneton,"Magnet Pull, Sturdy",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+83,Farfetch’d,"Keen Eye, Inner Focus",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+84,Doduo,"Run Away, Early Bird",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+85,Dodrio,"Run Away, Early Bird",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+86,Seel,Thick Fat,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+87,Dewgong,Thick Fat,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+88,Grimer,"Stench, Sticky Hold",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+89,Muk,"Stench, Sticky Hold",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+90,Shellder,Shell Armor,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+91,Cloyster,Shell Armor,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+92,Gastly,Levitate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+93,Haunter,Levitate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+94,Gengar,Levitate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+95,Onix,"Rock Head, Sturdy",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+96,Drowzee,Insomnia,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+97,Hypno,Insomnia,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+98,Krabby,"Hyper Cutter, Shell Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+99,Kingler,"Hyper Cutter, Shell Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+100,Voltorb,"Soundproof, Static",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+101,Electrode,"Soundproof, Static",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+102,Exeggcute,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+103,Exeggutor,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+104,Cubone,"Rock Head, Lightning Rod",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+105,Marowak,"Rock Head, Lightning Rod",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+106,Hitmonlee,Limber,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+107,Hitmonchan,Keen Eye,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+108,Lickitung,"Own Tempo, Oblivious",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+109,Koffing,Levitate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+110,Weezing,Levitate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+111,Rhyhorn,"Lightning Rod, Rock Head",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+112,Rhydon,"Lightning Rod, Rock Head",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+113,Chansey,"Natural Cure, Serene Grace",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+114,Tangela,Chlorophyll,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+115,Kangaskhan,Early Bird,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+116,Horsea,Swift Swim,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+117,Seadra,Poison Point,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+118,Goldeen,"Swift Swim, Water Veil",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+119,Seaking,"Swift Swim, Water Veil",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+120,Staryu,"Illuminate, Natural Cure",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+121,Starmie,"Illuminate, Natural Cure",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+122,Mr. Mime,Soundproof,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+123,Scyther,Swarm,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+124,Jynx,Oblivious,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+125,Electabuzz,Static,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+126,Magmar,Flame Body,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+127,Pinsir,Hyper Cutter,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+128,Tauros,Intimidate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+129,Magikarp,Swift Swim,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+130,Gyarados,Intimidate,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+131,Lapras,"Water Absorb, Shell Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+132,Ditto,Limber,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+133,Eevee,Run Away,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+134,Vaporeon,Water Absorb,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+135,Jolteon,Volt Absorb,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+136,Flareon,Flash Fire,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+137,Porygon,Trace,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+138,Omanyte,"Swift Swim, Shell Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+139,Omastar,"Swift Swim, Shell Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+140,Kabuto,"Swift Swim, Battle Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+141,Kabutops,"Swift Swim, Battle Armor",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+142,Aerodactyl,"Rock Head, Pressure",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+143,Snorlax,"Immunity, Thick Fat",PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+144,Articuno,Pressure,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+145,Zapdos,Pressure,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+146,Moltres,Pressure,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+147,Dratini,Shed Skin,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+148,Dragonair,Shed Skin,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+149,Dragonite,Inner Focus,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+150,Mewtwo,Pressure,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
+151,Mew,Synchronize,PokéAPI / historial de habilidades de Gen III,Revisión histórica Gen III
