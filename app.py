@@ -194,10 +194,13 @@ def main():
     except (ValueError, KeyError, OSError) as error:
         st.error(f"No se pudo leer el CSV: {error}")
         st.stop()
-    if es_demo:
-        st.info("Base local de revisión: 151 registros, ubicaciones contrastadas con WikiDex "
-                "y habilidades históricas de la generación III. Falta comprobar el origen "
-                "de cada medida antes de declarar definitiva la base.")
+    
+if es_demo:
+    st.caption(
+        "Datos: Base local de 151 Pokémon de Kanto. "
+        "Las ubicaciones y habilidades requirieron revisión manual adicional "
+        "con fuentes de referencia. Las medidas de altura y peso "
+        "están pendientes de validación completa." )
     else:
         st.success(f"{len(df)} Pokémon cargados correctamente.")
         pendientes = df["Estado_Ubicacion"].str.contains("Pendiente|verificar|Sin ubicación", case=False).sum()
