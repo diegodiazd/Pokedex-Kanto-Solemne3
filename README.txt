@@ -20,7 +20,7 @@ WikiDex (ubicaciones específicas de Rojo Fuego): https://www.wikidex.net/wiki/L
 API REST opcional: generar_csv.py consulta https://pokeapi.co/api/v2/ con requests.get(). No se necesita para ejecutar la app desde los CSV locales.
 
 DATOS Y PREPARACIÓN
-pokemon_kanto_151_REVISADO.csv contiene los 151 registros utilizados; habilidades_rojo_fuego_151.csv complementa las habilidades históricas de tercera generación y ubicaciones_rojo_fuego_151.csv distingue localización y método de obtención. El cruce se hace por Nro_Pokedex. Se comprueba identificación completa sin duplicados, se convierten altura (m) y peso (kg) a valores numéricos, se separan Tipo_1 y Tipo_2 y se construyen Cantidad_Tipos y Altura_y_Peso. No se utiliza IMC.
+pokemon_kanto_151_REVISADO.csv contiene los 151 registros utilizados; habilidades_rojo_fuego_151.csv complementa las habilidades históricas de tercera generación y ubicaciones_rojo_fuego_151.csv distingue localización y método de obtención. El cruce se hace por Nro_Pokedex. Se comprueba identificación completa sin duplicados, se convierten altura (m) y peso (kg) a valores numéricos, se separan Tipo_1 y Tipo_2 y se construyen Cantidad_Tipos y Altura_y_Peso. 
 Nota: la base de trabajo no es una extracción completa en vivo; las alturas y pesos se pueden cotejar sin modificar el CSV mediante validar_api.py.
 
 EJECUCIÓN (WINDOWS)
@@ -42,4 +42,4 @@ RESULTADOS BASE Y LIMITACIONES
 ENTREGA
 Incluir app.py, datos_pokemon.py, los tres CSV, requirements.txt, README.txt, imagenes/, informe breve (máximo 3 páginas), presentación grupal y demás recursos para reproducir. El ZIP definitivo se nombra incluyendo nombres y apellidos de TODO el equipo: Solemne3_NombreApellido_NombreApellido.zip. Adjuntarlo en Blackboard con la URL de Streamlit y verificar que la versión publicada corresponde a la entregada.
 
-FECHA LÍMITE: 3 DE DICIEMBRE DE 2026, 12:00 HORAS (rúbrica oficial).
+
